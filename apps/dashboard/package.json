@@ -117,7 +117,7 @@
     "vaul": "^1.1.2",
     "ws": "^8.21.2",
     "y-monaco": "^0.1.6",
-    "y-websocket": "^1.4.5",
+    "y-websocket": "^3.0.0",
     "yjs": "^13.6.32"
   },
   "devDependencies": {
