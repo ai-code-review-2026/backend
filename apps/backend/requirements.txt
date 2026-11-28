@@ -128,6 +128,7 @@ opentelemetry-semantic-conventions==0.65b0 ; python_version >= "3.11" and python
 opentelemetry-util-http==0.65b0 ; python_version >= "3.11" and python_version < "4.0"
 orjson==3.11.9 ; python_version >= "3.11" and python_version < "4.0"
 ormsgpack==1.12.2 ; python_version >= "3.11" and python_version < "4.0"
+
 packaging==26.2 ; python_version >= "3.11" and python_version < "4.0"
 pathspec==1.1.1 ; python_version >= "3.11" and python_version < "4.0"
 peewee==3.19.0 ; python_version >= "3.11" and python_version < "4.0"
